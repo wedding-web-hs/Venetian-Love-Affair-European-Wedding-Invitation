@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camille &amp; Lorenzo — A Venetian Love Affair | June 19, 2027</title>
+  <meta name="description" content="Together with their families, Camille Laurent and Lorenzo Visconti invite you to celebrate their destination wedding in Venice, Italy — June 18–20, 2027.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23F7F4EF' stroke='%23D5BE94' stroke-width='3'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Georgia,serif' font-size='22' fill='%2327303F'%3EC%26L%3C/text%3E%3C/svg%3E">
+
+  <!-- Luxury Editorial Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Floating Delicate Floral Petals Overlay -->
+  <div id="floating-florals" aria-hidden="true"></div>
+
+  <!-- Cinematic Transition Veil -->
+  <div id="cinematic-veil" class="cinematic-veil" aria-hidden="true"></div>
+
+  <!-- Editorial Sticky Navigation -->
+  <header id="editorial-nav" class="editorial-nav">
+    <a href="#invitation" class="nav-monogram">
+      <span class="nav-monogram-seal">C&amp;L</span>
+      <span>Venezia · 2027</span>
+    </a>
+
+    <button id="nav-mobile-toggle" class="nav-mobile-toggle" aria-label="Toggle Menu" type="button">
+      &#9776;
+    </button>
+
+    <ul id="nav-links" class="nav-links">
+      <li><a href="#invitation">Invitation</a></li>
+      <li><a href="#families">Families</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#ceremonies">Celebrations</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#destination">Venice</a></li>
+      <li><a href="#travel">Travel</a></li>
+      <li><a href="#rsvp">RSVP</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button id="nav-music-btn" class="nav-pill-btn" type="button">Music</button>
+      <button class="nav-pill-btn" type="button" data-replay-opening>Replay 3D Card</button>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       3D OPENING: VENETIAN CANAL + FLOATING POSTCARD + RIBBON + 3D BIFOLD
+       ====================================================================== -->
+  <section id="opening-stage" aria-label="3D Venetian Wedding Postcard Opening">
+    <canvas id="canal-canvas"></canvas>
+    <div class="canal-atmosphere-veil" aria-hidden="true"></div>
+
+    <div class="opening-header-banner">
+      <p class="eyebrow">A Venetian Love Affair · XIX Giugno MMXXVII</p>
+      <h1 class="opening-header-title">By Royal &amp; Lagoon Decree, You Are Invited</h1>
+    </div>
+
+    <div class="postcard-scene">
+      <div id="postcard-rig" class="postcard-rig">
+
+        <!-- 3D Vintage Postcard (Front & Back Flip) -->
+        <div id="postcard-card" class="postcard-card" role="region" aria-label="Interactive 3D Venetian Postcard">
+          <div class="postcard-sheen"></div>
+
+          <!-- Postcard Front -->
+          <div class="postcard-face postcard-front">
+            <div class="postcard-front-frame">
+              <img src="assets/images/postcard-venice-canal.png" alt="Fine-art watercolor illustration of a romantic Venetian canal with palazzi, marble statues, and gondolas">
+
+              <div class="venice-stamp" aria-hidden="true">
+                <div class="venice-stamp-art">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+                    <path d="M3 16c4 3 14 3 18 0"/>
+                    <path d="M5 14c1-4 4-8 7-9 3 1 6 5 7 9"/>
+                    <circle cx="12" cy="8" r="1.4"/>
+                  </svg>
+                </div>
+                <small>Venezia</small>
+              </div>
+
+              <div class="postmark-circle" aria-hidden="true">
+                <span>Posta<br>Veneziana<br>19·06·27</span>
+              </div>
+
+              <div class="postcard-caption-strip">
+                <h2>A Venetian Love Affair</h2>
+                <span>Camille &amp; Lorenzo · Venice</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Postcard Back -->
+          <div class="postcard-face postcard-back">
+            <div class="postcard-back-note">
+              <p class="script-greeting">Carissimi Amici,</p>
+              <p>
+                From the limestone colonnades of Paris to dusk along the Grand Canal, every chapter of our story has led to this midsummer gathering in La Serenissima.
+              </p>
+              <p style="margin-bottom:0;">
+                Untie the silk ribbon to reveal your formal invitation for three days of music, candlelight, and celebration.
+              </p>
+            </div>
+            <div class="postcard-back-divider"></div>
+            <div class="postcard-back-address">
+              <div class="venice-stamp" style="top:16px; right:16px;">
+                <div class="venice-stamp-art">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+                    <path d="M12 3v18M5 10c2-3 12-3 14 0"/>
+                  </svg>
+                </div>
+                <small>Italia</small>
+              </div>
+              <div class="address-line">To Our Cherished Guest</div>
+              <div class="address-line">Palazzo Contarini-Valier</div>
+              <div class="address-line">Canal Grande · Venezia, Italia</div>
+              <div class="address-line">June 18 – 20, 2027</div>
+            </div>
+          </div>
+
+          <!-- Decorative Silk Ribbon & Wax Seal (bound to postcard front face) -->
+          <div id="ribbon-assembly" class="ribbon-assembly">
+            <div class="ribbon-band-h"></div>
+            <div class="ribbon-band-v"></div>
+
+            <div id="ribbon-bow-knot" class="ribbon-bow-knot" title="Untie Ribbon">
+              <div class="bow-tail bow-tail--left"></div>
+              <div class="bow-tail bow-tail--right"></div>
+              <div class="bow-loop bow-loop--left"></div>
+              <div class="bow-loop bow-loop--right"></div>
+            </div>
+
+            <button id="wax-seal-btn" class="wax-seal-btn" type="button" aria-label="Unseal Champagne Wax Seal and Open Invitation">
+              <span class="wax-seal-inner">
+                <span>C&amp;L</span>
+                <small>Open</small>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3D Opening Bifold Invitation Card (Center-Spined Hinge) -->
+        <div id="bifold-invitation" class="bifold-invitation" aria-live="polite">
+          <!-- Inside Right Page (stationary at 50%..100%) -->
+          <div class="bifold-right-slot">
+            <div class="bifold-right-page">
+              <div class="bifold-inner-border"></div>
+              <p class="eyebrow" style="margin-bottom:0.2rem;">Save the Celebration</p>
+
+              <!-- Animated Handwriting Reveal -->
+              <svg id="bifold-handwriting" class="handwriting-svg" viewBox="0 0 360 105" aria-label="Camille & Lorenzo">
+                <text class="hw-text-reveal" x="180" y="54" text-anchor="middle">Camille &amp; Lorenzo</text>
+                <path class="hw-stroke hw-stroke--champagne" d="M44 78 C110 92, 235 90, 316 74" />
+                <path class="hw-stroke" d="M128 91 C168 97, 214 95, 248 89" />
+              </svg>
+
+              <p class="bifold-date">Saturday, June 19, 2027</p>
+              <p class="bifold-place">Palazzo Contarini-Valier · Venice</p>
+
+              <button id="btn-enter-celebration" class="btn-luxury" type="button" style="padding:0.7rem 1.45rem; font-size:0.62rem;">
+                Enter the Celebration
+              </button>
+            </div>
+          </div>
+
+          <!-- Hinged Cover Leaf (starts covering right 50%, swings open left around center spine) -->
+          <div id="bifold-cover-hinge" class="bifold-cover-hinge">
+            <div class="bifold-cover-front">
+              <div class="bifold-inner-border"></div>
+              <p class="eyebrow" style="margin-bottom:0.4rem;">Venezia</p>
+              <span class="script-accent" style="font-size:2.2rem;">C &amp; L</span>
+              <p style="font-size:0.9rem; color:var(--ink-soft); margin:0.5rem 0 0;">XIX Giugno MMXXVII</p>
+            </div>
+            <div class="bifold-cover-inside">
+              <div class="bifold-inner-border"></div>
+              <svg width="64" height="44" viewBox="0 0 80 54" fill="none" stroke="#9F8555" stroke-width="1.2" style="margin-bottom:0.75rem;">
+                <path d="M12 50V26C12 12 68 12 68 26V50"/>
+                <path d="M22 50V28C22 18 58 18 58 28V50"/>
+                <line x1="6" y1="50" x2="74" y2="50"/>
+              </svg>
+              <p class="eyebrow" style="margin-bottom:0.5rem;">By Joyous Invitation</p>
+              <p style="font-size:0.96rem; color:var(--ink-soft); margin:0; line-height:1.5;">
+                Henri &amp; Claire Laurent<br>
+                <em>together with</em><br>
+                Marco &amp; Elena Visconti
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Opening Controls -->
+      <div class="opening-controls">
+        <button id="btn-flip-postcard" class="btn-luxury btn-luxury--ghost" type="button">Flip Postcard</button>
+        <button id="btn-unwrap-card" class="btn-luxury" type="button">Untie Ribbon &amp; Open</button>
+        <button id="btn-skip-opening" class="btn-luxury btn-luxury--ghost" type="button">Scroll to Invitation</button>
+      </div>
+
+      <div class="scroll-cue-indicator" aria-hidden="true">
+        <span>Explore Invitation</span>
+        <span class="scroll-cue-line"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       MAIN EDITORIAL INVITATION & LIVE COUNTDOWN
+       ====================================================================== -->
+  <main>
+    <div class="arch-divider" aria-hidden="true">
+      <svg class="arch-divider-svg" viewBox="0 0 680 64" fill="none">
+        <line x1="20" y1="36" x2="275" y2="36" stroke="currentColor" stroke-opacity="0.45"/>
+        <line x1="405" y1="36" x2="660" y2="36" stroke="currentColor" stroke-opacity="0.45"/>
+        <path d="M292 54V34C292 12 388 12 388 34V54" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M306 54V36C306 20 374 20 374 36V54" stroke="currentColor" stroke-opacity="0.5"/>
+        <circle cx="340" cy="36" r="4" fill="currentColor" fill-opacity="0.65"/>
+      </svg>
+    </div>
+
+    <section id="invitation" class="section-block">
+      <div class="container">
+        <div class="invitation-suite-card reveal-block">
+          <svg class="arch-crest-top" viewBox="0 0 110 64" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M18 56V30C18 10 92 10 92 30V56"/>
+            <path d="M32 56V33C32 18 78 18 78 33V56" stroke-opacity="0.55"/>
+            <line x1="8" y1="56" x2="102" y2="56"/>
+            <circle cx="55" cy="24" r="3.5" fill="currentColor"/>
+          </svg>
+
+          <p class="eyebrow">The Honour of Your Presence</p>
+          <p class="parents-line">
+            Henri &amp; Claire Laurent of Lyon &amp; Paris<br>
+            <em>together with</em><br>
+            Marco &amp; Elena Visconti of Milan &amp; Lake Como
+          </p>
+          <p class="eyebrow" style="margin-top:0.8rem; color:var(--ink-muted);">joyfully invite you to the marriage of</p>
+
+          <div class="couple-names-lockup">
+            <!-- Animated SVG Calligraphy Flourish + Script Lockup -->
+            <svg id="invitation-handwriting" class="handwriting-svg handwriting-svg--large" viewBox="0 0 640 104" aria-label="A Venetian Love Affair">
+              <text class="hw-text-reveal" x="320" y="50" text-anchor="middle" style="font-size:2.85rem;">A Venetian Love Affair</text>
+              <path class="hw-stroke hw-stroke--champagne" d="M108 74 C210 88, 420 88, 532 72" />
+              <path class="hw-stroke" d="M228 88 C288 95, 352 94, 412 86" />
+            </svg>
+            <h2 class="couple-formal-names">
+              Camille Laurent <span class="amp">&amp;</span> Lorenzo Visconti
+            </h2>
+          </div>
+
+          <p class="invitation-prose">
+            Surrounded by the shimmering waterways, Palladian colonnades, and terraced gardens of Venice, we gather those dearest to our hearts for three midsummer evenings of vows, chamber music, and celebration.
+          </p>
+
+          <div class="invitation-date-band">
+            <span class="date-band-cell">Saturday<br>Four-Thirty Afternoon</span>
+            <span class="date-band-day">19 · VI · 2027</span>
+            <span class="date-band-cell">Grand Canal<br>Venice, Italy</span>
+          </div>
+
+          <div>
+            <a href="#rsvp" class="btn-luxury">Confirm Attendance</a>
+          </div>
+
+          <!-- Live Wedding Countdown -->
+          <div class="countdown-wrap">
+            <p class="eyebrow" style="margin-bottom:0.2rem;">Counting the Moments Until Vows (CEST)</p>
+            <div class="countdown-grid" role="timer" aria-live="off">
+              <div class="countdown-arch">
+                <span id="cd-days" class="countdown-num">000</span>
+                <span class="countdown-label">Days</span>
+              </div>
+              <div class="countdown-arch">
+                <span id="cd-hours" class="countdown-num">00</span>
+                <span class="countdown-label">Hours</span>
+              </div>
+              <div class="countdown-arch">
+                <span id="cd-mins" class="countdown-num">00</span>
+                <span class="countdown-label">Minutes</span>
+              </div>
+              <div class="countdown-arch">
+                <span id="cd-secs" class="countdown-num">00</span>
+                <span class="countdown-label">Seconds</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 2: FAMILY INTRODUCTION
+         ================================================================== -->
+    <section id="families" class="section-block section-block--powder">
+      <div class="container">
+        <div class="section-header reveal-block">
+          <p class="eyebrow">Two Houses, One Gathering</p>
+          <h2 class="section-title">The Families Welcoming You</h2>
+          <div class="editorial-rule">
+            <span class="line"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l2.4 5.6L20 11l-5.6 2.4L12 19l-2.4-5.6L4 11l5.6-2.4z"/></svg>
+            <span class="line"></span>
+          </div>
+          <p class="section-subtitle">
+            Across the Alps between France and Lombardy, our parents look forward with boundless warmth to greeting every cherished guest upon the Venetian water stairs.
+          </p>
+        </div>
+
+        <div class="families-grid">
+          <article class="family-card reveal-block">
+            <div class="family-crest">L</div>
+            <h3>La Maison Laurent</h3>
+            <p class="family-origin">Lyon &amp; Île Saint-Louis, Paris</p>
+            <p class="family-parents">Henri &amp; Claire Laurent</p>
+            <p>
+              Architects of quiet Sunday salons, rare botanical editions, and Loire valley summers, Henri and Claire welcome family and friends from France and abroad to share in Camille’s joyous celebration.
+            </p>
+            <p class="family-kin">
+              Joined by Maid of Honour Margot Laurent (Sister of the Bride) &amp; Grand-mère Geneviève Delacroix
+            </p>
+          </article>
+
+          <article class="family-card family-card--lavender reveal-block">
+            <div class="family-crest">V</div>
+            <h3>Casa Visconti</h3>
+            <p class="family-origin">Brera, Milan &amp; Bellagio, Lake Como</p>
+            <p class="family-parents">Marco &amp; Elena Visconti</p>
+            <p>
+              Devoted patrons of chamber music, Milanese design, and lagoon heritage, Marco and Elena warmly open the doors of Venice to celebrate Lorenzo and Camille as they begin life hand in hand.
+            </p>
+            <p class="family-kin">
+              Joined by Best Man Matteo Visconti (Brother of the Groom) &amp; Zia Beatrice Conti
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 3: COUPLE STORY (PERSPECTIVE IMAGE MOVEMENT)
+         ================================================================== -->
+    <section id="story" class="section-block">
+      <div class="container">
+        <div class="section-header reveal-block">
+          <p class="eyebrow">From Paris to La Serenissima</p>
+          <h2 class="section-title">Our Story in Four Chapters</h2>
+          <div class="editorial-rule">
+            <span class="line"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="7"/></svg>
+            <span class="line"></span>
+          </div>
+          <p class="section-subtitle">
+            An autumn exhibition in Paris, quiet afternoons among chateau balustrades, and a twilight promise gliding over calm Venetian waters.
+          </p>
+        </div>
+
+        <div class="story-chapters">
+          <!-- Chapter 1 -->
+          <div class="story-row reveal-block">
+            <div class="story-media">
+              <div class="frame-3d">
+                <div class="frame-3d-bezel">
+                  <div class="frame-3d-mat">
+                    <div class="frame-3d-artwork" style="aspect-ratio:4/5;">
+                      <img src="assets/images/story-paris-palais.png" alt="Illustration of Camille and Lorenzo walking beneath classical French conservatory arches in Paris">
+                      <div class="frame-3d-glare"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="story-copy">
+              <span class="story-chapter-tag">Chapter I · October 2022 · Paris</span>
+              <h3>A Rainy Vernissage Beneath Glass Arches</h3>
+              <p>
+                Camille was sketching Palladian colonnade proportions for an architectural monograph when Lorenzo asked whether the conservatory courtyard reminded her of Venice. One shared espresso stretched past closing bells and along the Seine until midnight.
+              </p>
+              <p class="story-quote">“Some conversations feel like returning home.”</p>
+            </div>
+          </div>
+
+          <!-- Chapter 2 -->
+          <div class="story-row is-reversed reveal-block">
+            <div class="story-media">
+              <div class="frame-3d">
+                <div class="frame-3d-bezel frame-3d-bezel--silver">
+                  <div class="frame-3d-mat">
+                    <div class="frame-3d-artwork" style="aspect-ratio:4/5;">
+                      <img src="assets/images/story-loire-gardens.png" alt="Illustration of a French chateau garden with marble sculptures, reflecting pool, and lavender borders">
+                      <div class="frame-3d-glare"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="story-copy">
+              <span class="story-chapter-tag">Chapter II · May 2024 · Loire Valley</span>
+              <h3>Chateau Gardens &amp; Lavender Evenings</h3>
+              <p>
+                Spring weekends carried us to Camille’s family countryside house in France—sketching carved balustrades beside stone fountains, reading poetry under blooming lavender borders, and discovering a shared devotion to timeless European craft.
+              </p>
+              <p class="story-quote">“In quiet gardens, forever sounded effortless.”</p>
+            </div>
+          </div>
+
+          <!-- Chapter 3 -->
+          <div class="story-row reveal-block">
+            <div class="story-media">
+              <div class="frame-3d">
+                <div class="frame-3d-bezel">
+                  <div class="frame-3d-mat">
+                    <div class="frame-3d-artwork" style="aspect-ratio:4/5;">
+                      <img src="assets/images/story-venice-proposal.png" alt="Illustration of couple in a lantern-lit gondola on the Venetian lagoon at lavender dusk">
+                      <div class="frame-3d-glare"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="story-copy">
+              <span class="story-chapter-tag">Chapter III · September 2025 · Venice</span>
+              <h3>A Twilight Promise by Punta della Dogana</h3>
+              <p>
+                As sunset turned the lagoon into powder blue and champagne gold, our wooden boat paused silently opposite Santa Maria della Salute. With a pearl-and-sapphire heirloom ring in hand, Lorenzo asked the question that brings us all back to Venice.
+              </p>
+              <p class="story-quote">“Sì, per sempre — Yes, forever.”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 4: ALL WEDDING CEREMONIES & SCHEDULES
+         ================================================================== -->
+    <div class="arch-divider" aria-hidden="true">
+      <svg class="arch-divider-svg" viewBox="0 0 680 64" fill="none">
+        <line x1="20" y1="36" x2="275" y2="36" stroke="currentColor" stroke-opacity="0.45"/>
+        <line x1="405" y1="36" x2="660" y2="36" stroke="currentColor" stroke-opacity="0.45"/>
+        <path d="M292 54V34C292 12 388 12 388 34V54" stroke="currentColor" stroke-width="1.3"/>
+        <circle cx="340" cy="34" r="5" stroke="currentColor" stroke-width="1.2"/>
+      </svg>
+    </div>
+
+    <section id="ceremonies" class="section-block section-block--lavender">
+      <div class="container">
+        <div class="section-header reveal-block">
+          <p class="eyebrow">Three Days in La Serenissima</p>
+          <h2 class="section-title">Wedding Celebrations &amp; Schedule</h2>
+          <p class="section-subtitle">
+            Each gathering unfolds in a distinct historic setting across the lagoon—connected by private mahogany water launches.
+          </p>
+        </div>
+
+        <div class="ceremony-tabs" role="tablist" aria-label="Wedding Weekend Schedule">
+          <button class="ceremony-tab is-active" type="button" data-day="friday" role="tab" aria-selected="true">
+            <strong>Day I · Friday, June 18</strong>
+            <span>Welcome Soirée</span>
+          </button>
+          <button class="ceremony-tab" type="button" data-day="saturday" role="tab" aria-selected="false">
+            <strong>Day II · Saturday, June 19</strong>
+            <span>The Wedding &amp; Gala</span>
+          </button>
+          <button class="ceremony-tab" type="button" data-day="sunday" role="tab" aria-selected="false">
+            <strong>Day III · Sunday, June 20</strong>
+            <span>Torcello Farewell Brunch</span>
+          </button>
+        </div>
+
+        <!-- Day 1: Friday -->
+        <div class="ceremony-panel is-active" data-day="friday">
+          <div class="schedule-grid">
+            <article class="event-card">
+              <div>
+                <div class="event-time">17:30 · Water Arrival</div>
+                <h4>Dockside Bellini Aperitivo</h4>
+                <p class="event-location">San Marco &amp; Giudecca Private Piers</p>
+                <p>Private Riva launches whisk guests from partner palazzi across the glistening Giudecca basin with chilled Venetian peach Bellinis.</p>
+              </div>
+              <span class="event-attire">Attire: Riviera Summer Elegance</span>
+            </article>
+
+            <article class="event-card">
+              <div>
+                <div class="event-time">19:30 – 22:30 · Soirée</div>
+                <h4>Welcome Dinner in the Lavender Cloister</h4>
+                <p class="event-location">Giardini del Chiostro · Giudecca</p>
+                <p>Long linen tables beneath a glass-and-limestone French orangery, acoustic string trio, and seasonal lagoon coastal courses.</p>
+              </div>
+              <span class="event-attire">Palette: Powder Blue, Pearl &amp; Lavender</span>
+            </article>
+          </div>
+        </div>
+
+        <!-- Day 2: Saturday -->
+        <div class="ceremony-panel" data-day="saturday">
+          <div class="schedule-grid">
+            <article class="event-card">
+              <div>
+                <div class="event-time">16:00 · Arrival Prelude</div>
+                <h4>Courtyard Arrival &amp; String Quartet</h4>
+                <p class="event-location">Palazzo Contarini-Valier · Grand Canal</p>
+                <p>Step ashore directly at the private sixteenth-century water gate as classical strings perform Vivaldi and Debussy in the marble loggia.</p>
+              </div>
+              <span class="event-attire">Attire: Black Tie Formal</span>
+            </article>
+
+            <article class="event-card">
+              <div>
+                <div class="event-time">16:30 · The Ceremony</div>
+                <h4>Exchange of Vows Under the Loggia</h4>
+                <p class="event-location">Palladian Marble Portico</p>
+                <p>Surrounded by carved classical statuary and cascading pearl garden roses overlooking the canal, Camille and Lorenzo exchange lifelong vows.</p>
+              </div>
+              <span class="event-attire">Please Take Seats by 16:15</span>
+            </article>
+
+            <article class="event-card">
+              <div>
+                <div class="event-time">18:00 · Cocktail Hour</div>
+                <h4>Sculpture Garden Champagne Reception</h4>
+                <p class="event-location">Chateau Boxwood Terrace</p>
+                <p>Vintage Franciacorta tower, delicate French-Venetian canapés, and classical concert harp amidst manicured hedges and stone nymphs.</p>
+              </div>
+              <span class="event-attire">Garden Strolling &amp; Portraits</span>
+            </article>
+
+            <article class="event-card">
+              <div>
+                <div class="event-time">20:00 · Grand Gala</div>
+                <h4>Candlelit Dinner in Salone degli Specchi</h4>
+                <p class="event-location">Hall of Mirrors · Piano Nobile</p>
+                <p>Four-course tasting dinner under Venetian Murano crystal chandeliers, heartfelt toasts, and our custom mille-feuille wedding cake.</p>
+              </div>
+              <span class="event-attire">Evening Gala &amp; Toasts</span>
+            </article>
+
+            <article class="event-card">
+              <div>
+                <div class="event-time">22:30 – 01:30 · After Hours</div>
+                <h4>Midnight Waltz &amp; Lagoon Terrace Lounge</h4>
+                <p class="event-location">Waterfront Loggia &amp; Jazz Salon</p>
+                <p>Opening waltz under starlight followed by French electro-jazz, espresso martinis, and midnight gelato carts by the water.</p>
+              </div>
+              <span class="event-attire">Boat Shuttles Until 02:00</span>
+            </article>
+          </div>
+        </div>
+
+        <!-- Day 3: Sunday -->
+        <div class="ceremony-panel" data-day="sunday">
+          <div class="schedule-grid">
+            <article class="event-card">
+              <div>
+                <div class="event-time">11:30 – 14:30 · Farewell</div>
+                <h4>Garden Brunch on Torcello Island</h4>
+                <p class="event-location">Locanda Cipressi · Northern Lagoon</p>
+                <p>A tranquil morning boat voyage to ancient Torcello for warm croissants, wildflower honey, artisanal Venetian pasticceria, and chilled rosé under shaded rose pergolas.</p>
+              </div>
+              <span class="event-attire">Attire: Relaxed Linen Chic</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="schedule-actions">
+          <button id="btn-download-ics" class="btn-luxury" type="button">
+            Save Weekend to Calendar (.ics)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 5: PHOTO GALLERY WITH 3D PHOTO FRAMES & LIGHTBOX
+         ================================================================== -->
+    <section id="gallery" class="section-block">
+      <div class="container">
+        <div class="section-header reveal-block">
+          <p class="eyebrow">Curated Keepsakes · Interactive 3D Frames</p>
+          <h2 class="section-title">The Venetian Folio Gallery</h2>
+          <p class="section-subtitle">
+            Move across any museum frame for subtle depth movement, or click to inspect each bespoke plate up close.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item reveal-block">
+            <div class="frame-3d" tabindex="0" role="button" data-title="L’Automne au Palais" data-caption="Where an exhibition sketch became an endless Parisian evening · October 2022">
+              <div class="frame-3d-bezel">
+                <div class="frame-3d-mat">
+                  <div class="frame-3d-artwork">
+                    <img src="assets/images/story-paris-palais.png" alt="Couple portrait beneath Parisian arched glass colonnade">
+                    <div class="frame-3d-glare"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="frame-3d-plaque">
+                <strong>I · Paris Colonnade</strong>
+                <span>Autumn 2022</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal-block">
+            <div class="frame-3d" tabindex="0" role="button" data-title="Jardins du Château" data-caption="Manicured parterres, lavender terraces, and limestone balustrades · Loire Valley">
+              <div class="frame-3d-bezel frame-3d-bezel--silver">
+                <div class="frame-3d-mat">
+                  <div class="frame-3d-artwork">
+                    <img src="assets/images/story-loire-gardens.png" alt="French chateau formal gardens with reflecting pool and lavender">
+                    <div class="frame-3d-glare"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="frame-3d-plaque">
+                <strong>II · Chateau Parterres</strong>
+                <span>Spring 2024</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal-block">
+            <div class="frame-3d" tabindex="0" role="button" data-title="Crépuscule à Venise" data-caption="Lantern light reflected on powder-blue waters during our proposal · Venice">
+              <div class="frame-3d-bezel">
+                <div class="frame-3d-mat">
+                  <div class="frame-3d-artwork">
+                    <img src="assets/images/story-venice-proposal.png" alt="Couple in gondola facing Santa Maria della Salute at twilight">
+                    <div class="frame-3d-glare"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="frame-3d-plaque">
+                <strong>III · Twilight Proposal</strong>
+                <span>September 2025</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal-block">
+            <div class="frame-3d" tabindex="0" role="button" data-title="Cire &amp; Soie" data-caption="Deckle-edge Pearl cotton stationery sealed in Champagne wax &amp; Powder Blue silk">
+              <div class="frame-3d-bezel frame-3d-bezel--silver">
+                <div class="frame-3d-mat">
+                  <div class="frame-3d-artwork">
+                    <img src="assets/images/gallery-stationery-seal.png" alt="Handmade cotton paper wedding invitation with gold wax seal and silk ribbon">
+                    <div class="frame-3d-glare"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="frame-3d-plaque">
+                <strong>IV · The Invitation Suite</strong>
+                <span>Atelier Stationery</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal-block">
+            <div class="frame-3d" tabindex="0" role="button" data-title="Fontaine des Nymphes" data-caption="Classical marble sculpture surrounded by wisteria and rippling fountain water">
+              <div class="frame-3d-bezel">
+                <div class="frame-3d-mat">
+                  <div class="frame-3d-artwork">
+                    <img src="assets/images/gallery-sculpture-fountain.png" alt="Classical European marble statue centered in a powder-blue stone fountain">
+                    <div class="frame-3d-glare"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="frame-3d-plaque">
+                <strong>V · Sculpture Garden</strong>
+                <span>Classical Detail</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal-block">
+            <div class="frame-3d" tabindex="0" role="button" data-title="Serenata sul Canal Grande" data-caption="Palladian palazzi, stone bridges, and tranquil morning light across Venice">
+              <div class="frame-3d-bezel frame-3d-bezel--silver">
+                <div class="frame-3d-mat">
+                  <div class="frame-3d-artwork">
+                    <img src="assets/images/postcard-venice-canal.png" alt="Illustrated Grand Canal panorama with palazzi and gondolas">
+                    <div class="frame-3d-glare"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="frame-3d-plaque">
+                <strong>VI · Grand Canal Vista</strong>
+                <span>Venezia, Italia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D Gallery Inspection Lightbox -->
+    <div id="gallery-lightbox" class="lightbox-modal" aria-hidden="true" role="dialog" aria-label="Artwork Frame Inspection">
+      <div class="lightbox-stage">
+        <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close Lightbox">&times;</button>
+        <button id="lightbox-prev" class="lightbox-nav lightbox-prev" type="button" aria-label="Previous Plate">&#8249;</button>
+        <button id="lightbox-next" class="lightbox-nav lightbox-next" type="button" aria-label="Next Plate">&#8250;</button>
+        <img id="lightbox-img" src="assets/images/postcard-venice-canal.png" alt="">
+        <h4 id="lightbox-title"></h4>
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <!-- ==================================================================
+         SECTION 6: DESTINATION & VENUE INFORMATION + LAGOON MAP
+         ================================================================== -->
+    <section id="destination" class="section-block section-block--powder">
+      <div class="container">
+        <div class="water-banner reveal-block">
+          <canvas id="water-divider-canvas" aria-hidden="true"></canvas>
+          <div class="water-banner-content">
+            <p class="eyebrow" style="margin-bottom:0.35rem;">Destination &amp; Historic Venues</p>
+            <h2 class="section-title" style="margin-bottom:0.5rem;">Venice &amp; The Lagoon</h2>
+            <p style="margin:0; font-style:italic; color:var(--ink-soft);">
+              Three sanctuaries of European Renaissance architecture, formal French gardens, and quiet island elegance connected by water.
+            </p>
+          </div>
+        </div>
+
+        <div class="venue-showcase-grid reveal-block">
+          <div class="venue-selector-cards">
+            <button class="venue-card is-active" type="button" data-venue="palazzo">
+              <div class="venue-card-meta">Saturday Ceremony &amp; Gala · Dorsoduro / Grand Canal</div>
+              <h4>Palazzo Contarini-Valier</h4>
+              <p>
+                A luminous 16th-century Palladian residence featuring marble Corinthian colonnades opening directly onto the water, manicured sculpture gardens, and the gilded Hall of Mirrors.
+              </p>
+            </button>
+
+            <button class="venue-card" type="button" data-venue="giardini">
+              <div class="venue-card-meta">Friday Welcome Soirée · Giudecca Island</div>
+              <h4>Giardini del Chiostro</h4>
+              <p>
+                A secluded French-inspired chateau garden and arched glass orangery framed by clipped boxwoods, blooming lavender borders, and antique marble urns overlooking St. Mark’s Basin.
+              </p>
+            </button>
+
+            <button class="venue-card" type="button" data-venue="torcello">
+              <div class="venue-card-meta">Sunday Farewell Brunch · Northern Lagoon</div>
+              <h4>Locanda Cipressi, Torcello</h4>
+              <p>
+                Set along the tranquil grassy canals of Venice’s earliest island settlement, where shaded climbing-rose pergolas and classical fountains invite an unhurried farewell morning.
+              </p>
+            </button>
+          </div>
+
+          <div class="venue-visual-panel">
+            <div>
+              <div class="venue-preview-photo">
+                <img id="venue-preview-img" src="assets/images/venue-palazzo-arch.png" alt="Palazzo Contarini-Valier marble Palladian loggia overlooking the Venetian lagoon">
+              </div>
+              <p id="venue-preview-caption" style="font-style:italic; font-size:0.98rem; color:var(--ink-soft); margin:0 0 1rem; text-align:center;">
+                Palazzo Contarini-Valier · Private Water-Gate Pier &amp; Salone degli Specchi
+              </p>
+            </div>
+
+            <!-- Interactive Venetian Lagoon Map -->
+            <div class="venetian-map-box">
+              <p class="eyebrow" style="font-size:0.56rem; margin-bottom:0.45rem; text-align:center;">
+                Interactive Venetian Lagoon Boat Route · Click Any Venue Pin
+              </p>
+              <svg class="venetian-map-svg" viewBox="0 0 420 210" aria-label="Illustrated map of Venice wedding venues">
+                <!-- Lagoon Water Background -->
+                <rect width="420" height="210" rx="4" fill="#DCE6F0" fill-opacity="0.45"/>
+                <!-- Stylized Venetian Main Island & S-Curve Grand Canal -->
+                <path d="M55 95 C95 65, 165 62, 225 85 C270 100, 295 135, 250 150 C205 160, 145 132, 95 142 Z" fill="#F7F4EF" stroke="#B9BCC5" stroke-width="1.2"/>
+                <path d="M95 114 C135 94, 185 132, 240 120" fill="none" stroke="#B8CADB" stroke-width="7" stroke-linecap="round"/>
+                <!-- Giudecca Island -->
+                <path d="M85 168 Q185 178 275 165 L268 184 Q180 192 92 182 Z" fill="#EFEAE1" stroke="#B9BCC5" stroke-width="1.1"/>
+                <!-- Torcello Island -->
+                <path d="M310 38 Q350 28 380 48 Q365 68 320 62 Z" fill="#EFEAE1" stroke="#B9BCC5" stroke-width="1.1"/>
+
+                <!-- Dashed Riva Boat Routes -->
+                <path d="M178 128 Q190 152 182 174" fill="none" stroke="#9F8555" stroke-width="1.4" stroke-dasharray="4 4"/>
+                <path d="M178 128 Q265 88 345 48" fill="none" stroke="#9F8555" stroke-width="1.4" stroke-dasharray="4 4"/>
+
+                <!-- Map Pins -->
+                <g class="map-pin is-active" data-venue="palazzo" transform="translate(178, 124)">
+                  <circle class="pin-ring" r="11" fill="#D5BE94" fill-opacity="0.32"/>
+                  <circle class="pin-dot" r="5.5" fill="#9F8555" stroke="#FDFCF9" stroke-width="1.5"/>
+                  <text x="14" y="4" font-family="Cinzel, serif" font-size="9.5" fill="#27303F">Palazzo Contarini-Valier</text>
+                </g>
+
+                <g class="map-pin" data-venue="giardini" transform="translate(182, 174)">
+                  <circle class="pin-ring" r="11" fill="#B6A4C9" fill-opacity="0.35"/>
+                  <circle class="pin-dot" r="5.5" fill="#7B95AE" stroke="#FDFCF9" stroke-width="1.5"/>
+                  <text x="14" y="4" font-family="Cinzel, serif" font-size="9.5" fill="#27303F">Giardini del Chiostro</text>
+                </g>
+
+                <g class="map-pin" data-venue="torcello" transform="translate(345, 48)">
+                  <circle class="pin-ring" r="11" fill="#B8CADB" fill-opacity="0.45"/>
+                  <circle class="pin-dot" r="5.5" fill="#7B95AE" stroke="#FDFCF9" stroke-width="1.5"/>
+                  <text x="-82" y="-12" font-family="Cinzel, serif" font-size="9.5" fill="#27303F">Torcello Brunch</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 7: TRAVEL & CONCIERGE INFORMATION
+         ================================================================== -->
+    <section id="travel" class="section-block">
+      <div class="container">
+        <div class="section-header reveal-block">
+          <p class="eyebrow">Arriving in Style</p>
+          <h2 class="section-title">Guest Concierge &amp; Travel Notes</h2>
+          <p class="section-subtitle">
+            Seamless arrivals by air, grand European rail, and private Venetian water taxi, with curated hotel allocations near San Marco.
+          </p>
+        </div>
+
+        <div class="travel-grid">
+          <article class="travel-card reveal-block">
+            <div class="travel-card-head">
+              <div class="travel-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>
+              </div>
+              <h4>By Air &amp; Private Water Launch</h4>
+            </div>
+            <ul>
+              <li>Fly into <strong>Venice Marco Polo Airport (VCE)</strong>, just 25 minutes from central Venice across the northern lagoon.</li>
+              <li>Our concierge coordinates private wooden <strong>Motoscafi water taxis</strong> directly from the airport pier to your hotel landing.</li>
+              <li>Alilaguna Blue &amp; Orange public water shuttles also depart every 30 minutes toward San Marco.</li>
+            </ul>
+            <span class="concierge-code">Boat Desk Code: LAURENT-VISCONTI-27</span>
+          </article>
+
+          <article class="travel-card reveal-block">
+            <div class="travel-card-head">
+              <div class="travel-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16M8 21l2-4m6 4l-2-4"/></svg>
+              </div>
+              <h4>By European High-Speed Rail</h4>
+            </div>
+            <ul>
+              <li>Arrive directly at <strong>Venezia Santa Lucia Station</strong> on the Grand Canal via Milan (2h 25m), Florence (2h 15m), or Paris TGV.</li>
+              <li>Private water-taxi rank awaits immediately down the station marble steps on the Grand Canal quay.</li>
+            </ul>
+            <span class="concierge-code">Station Pier: Scalzi · Grand Canal</span>
+          </article>
+
+          <article class="travel-card reveal-block">
+            <div class="travel-card-head">
+              <div class="travel-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+              </div>
+              <h4>Partner Palazzi &amp; Hotel Blocks</h4>
+            </div>
+            <ul>
+              <li><strong>The St. Regis Venice</strong> — San Marco Grand Canal waterfront (4 min boat ride to ceremony).</li>
+              <li><strong>Belmond Hotel Cipriani</strong> — Giudecca sanctuary adjacent to Friday’s welcome gardens.</li>
+              <li><strong>Palazzo Venart &amp; Aman Venice</strong> — Intimate historic suites along the Grand Canal.</li>
+            </ul>
+            <span class="concierge-code">Preferential Rate Code: CLVENEZIA2027</span>
+          </article>
+
+          <article class="travel-card reveal-block">
+            <div class="travel-card-head">
+              <div class="travel-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M4.2 4.2l1.4 1.4m12.8 12.8l1.4 1.4M1 12h2m18 0h2"/></svg>
+              </div>
+              <h4>June Weather &amp; Venetian Etiquette</h4>
+            </div>
+            <ul>
+              <li>Expect sun-washed days around <strong>24°C (75°F)</strong> cooling to breezy <strong>18°C (64°F)</strong> lagoon evenings—pack a light silk stole or shawl.</li>
+              <li>Venice’s historic stone bridges favor <strong>block heels or elegant flats</strong> for strolling before stepping onto water launches.</li>
+            </ul>
+            <span class="concierge-code">Palette Hint: Powder Blue, Pearl &amp; Champagne</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 8: RSVP STATIONERY FORM
+         ================================================================== -->
+    <section id="rsvp" class="section-block section-block--lavender">
+      <div class="container">
+        <div class="section-header reveal-block">
+          <p class="eyebrow">Répondez S’il Vous Plaît</p>
+          <h2 class="section-title">Kindly Reply by April 15, 2027</h2>
+          <p class="section-subtitle">
+            Please let us know which celebrations you will join so our concierge may arrange your private boat transfers and table seating.
+          </p>
+        </div>
+
+        <div class="rsvp-card reveal-block">
+          <form id="rsvp-form" class="rsvp-form">
+            <div class="field-group">
+              <label>Will You Join Us in Venice?</label>
+              <div class="attendance-choices">
+                <label class="choice-pill">
+                  <input type="radio" name="attendance" value="accepts" checked>
+                  <span>
+                    <strong>Joyfully Accepts</strong>
+                    <small>Wouldn’t miss Venice for the world</small>
+                  </span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="attendance" value="declines">
+                  <span>
+                    <strong>Regretfully Declines</strong>
+                    <small>Toasting warmly from afar</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="rsvp-name">Primary Guest Full Name *</label>
+                <input class="field-input" id="rsvp-name" name="name" type="text" required placeholder="e.g. Éléonore Moreau">
+              </div>
+              <div class="field-group">
+                <label for="rsvp-email">Email Address *</label>
+                <input class="field-input" id="rsvp-email" name="email" type="email" required placeholder="guest@example.com">
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="rsvp-guests">Number of Guests in Party</label>
+                <select class="field-select" id="rsvp-guests" name="guests">
+                  <option value="1">1 Guest (Solo)</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="rsvp-transfer">Arrival Water-Taxi Preference</label>
+                <select class="field-select" id="rsvp-transfer" name="transfer">
+                  <option value="Marco Polo Airport (VCE) Private Launch">Marco Polo Airport (VCE) Private Launch</option>
+                  <option value="Santa Lucia Rail Station Pier">Santa Lucia Rail Station Pier</option>
+                  <option value="Arriving Independently">Arriving Independently in Venice</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="companions-wrap" class="form-row-2">
+              <div class="field-group">
+                <label for="companion-0">Companion 1 Full Name</label>
+                <input class="field-input" id="companion-0" name="companion_0" type="text" placeholder="Full Name">
+              </div>
+            </div>
+
+            <div id="rsvp-events-group" class="field-group">
+              <label>Events Attending</label>
+              <div class="events-check-grid">
+                <label class="check-chip">
+                  <input type="checkbox" name="events" value="Friday Welcome Soirée" checked>
+                  <span><strong>Friday Soirée</strong><br><small>June 18 · Giudecca</small></span>
+                </label>
+                <label class="check-chip">
+                  <input type="checkbox" name="events" value="Saturday Ceremony & Gala" checked>
+                  <span><strong>Wedding &amp; Gala</strong><br><small>June 19 · Palazzo</small></span>
+                </label>
+                <label class="check-chip">
+                  <input type="checkbox" name="events" value="Sunday Torcello Brunch" checked>
+                  <span><strong>Torcello Brunch</strong><br><small>June 20 · Lagoon</small></span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="rsvp-dietary">Dietary Preferences or Allergies</label>
+                <input class="field-input" id="rsvp-dietary" name="dietary" type="text" placeholder="Vegetarian, shellfish allergy, etc.">
+              </div>
+              <div class="field-group">
+                <label for="rsvp-song">A Song for the Midnight Waltz / Terrace</label>
+                <input class="field-input" id="rsvp-song" name="song" type="text" placeholder="e.g. Clair de Lune / La Vie en Rose">
+              </div>
+            </div>
+
+            <div style="text-align:center; margin-top:0.5rem;">
+              <button class="btn-luxury btn-luxury--ink" type="submit">Seal &amp; Send RSVP</button>
+            </div>
+          </form>
+
+          <!-- Persisted Confirmation Card -->
+          <div id="rsvp-confirmation" class="rsvp-confirmation" aria-live="polite">
+            <div class="closing-crest" style="width:66px; height:66px; font-size:1.1rem; margin-bottom:1rem;">C&amp;L</div>
+            <p class="eyebrow">RSVP Received &amp; Recorded</p>
+            <h3 style="font-family:var(--font-display); font-weight:400; font-size:1.85rem; margin:0 0 0.6rem;">
+              Grazie Mille · Merci Beaucoup
+            </h3>
+            <div id="rsvp-summary-details" class="rsvp-pass-badge"></div>
+            <p style="color:var(--ink-soft); max-width:500px; margin:0.75rem auto 1.5rem;">
+              Our Venetian concierge team has recorded your reply. You may update your party details or download your keepsake guest pass anytime.
+            </p>
+            <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.85rem;">
+              <button id="btn-download-pass" class="btn-luxury" type="button">Download Guest Pass</button>
+              <button id="btn-edit-rsvp" class="btn-luxury btn-luxury--ghost" type="button">Edit Reply</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 9: CLOSING MESSAGE & SIGNATURE
+         ================================================================== -->
+    <section class="closing-section">
+      <div class="container">
+        <div class="closing-crest">C&amp;L</div>
+        <p class="eyebrow">Until the Lanterns Light the Canal</p>
+        <h2 class="section-title">We Cannot Wait to Welcome You to Venice</h2>
+        <p class="closing-note">
+          Your presence across oceans and borders is the greatest gift we could ever ask for. Bring your favourite dancing shoes, an appetite for candlelit toasts, and a willingness to lose track of time beside the lagoon.
+        </p>
+
+        <svg id="closing-handwriting" class="handwriting-svg" viewBox="0 0 420 96" aria-label="Con amore, Camille and Lorenzo">
+          <text class="hw-text-reveal" x="210" y="48" text-anchor="middle" style="font-size:2.6rem;">Con amore, Camille &amp; Lorenzo</text>
+          <path class="hw-stroke hw-stroke--champagne" d="M58 70 C140 84, 275 84, 362 68" />
+          <path class="hw-stroke" d="M138 84 C185 91, 235 90, 282 82" />
+        </svg>
+
+        <div class="closing-actions">
+          <button class="btn-luxury" type="button" data-replay-opening>Replay 3D Postcard Opening</button>
+          <a href="#invitation" class="btn-luxury btn-luxury--ghost">Return to Top of Invitation</a>
+        </div>
+
+        <footer class="editorial-footer">
+          Camille Laurent &amp; Lorenzo Visconti · XIX Giugno MMXXVII · Venezia, Italia · Powder Blue, Pearl, Lavender, Silver &amp; Champagne
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FLOATING CHAMBER MUSIC PLAYER DOCK
+       ====================================================================== -->
+  <aside id="music-dock" class="music-dock" aria-label="Venetian Wedding Music Player">
+    <div class="music-dock-header">
+      <button id="music-play-btn" class="music-play-btn" type="button" aria-label="Play or Pause Wedding Music">
+        <svg id="music-play-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+          <polygon points="7 4 20 12 7 20 7 4"></polygon>
+        </svg>
+      </button>
+
+      <div class="music-track-meta">
+        <strong id="music-title">Valzer sul Canal Grande</strong>
+        <span id="music-subtitle">Harp &amp; Chamber Strings</span>
+      </div>
+
+      <div class="music-eq" aria-hidden="true">
+        <i></i><i></i><i></i><i></i>
+      </div>
+
+      <button id="music-collapse-btn" class="music-toggle-btn" type="button" aria-label="Minimize Music Player">
+        &minus;
+      </button>
+    </div>
+
+    <div class="music-expanded-body">
+      <div class="music-progress-row">
+        <span id="music-time">0:00</span>
+        <div class="music-progress-bar">
+          <div id="music-progress-fill" class="music-progress-fill"></div>
+        </div>
+        <span>Loop</span>
+      </div>
+
+      <div class="music-controls-row">
+        <div class="music-track-pills">
+          <button class="track-chip is-active" type="button" data-track="0">Waltz I</button>
+          <button class="track-chip" type="button" data-track="1">Nocturne II</button>
+          <button class="track-chip" type="button" data-track="2">Aria III</button>
+        </div>
+        <input id="music-volume" class="music-vol" type="range" min="0" max="0.85" step="0.05" value="0.42" aria-label="Music Volume">
+      </div>
+    </div>
+  </aside>
+
+  <!-- Local Self-Contained Libraries + Modular Experience Scripts -->
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script type="module" src="js/canal-scene.js"></script>
+  <script src="js/music-player.js"></script>
+  <script src="js/opening-experience.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
